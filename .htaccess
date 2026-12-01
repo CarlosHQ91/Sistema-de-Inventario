@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+
+# Redirigir todo al directorio public/
+RewriteCond %{REQUEST_URI} !^/inventario/public/
+RewriteRule ^(.*)$ public/$1 [L]

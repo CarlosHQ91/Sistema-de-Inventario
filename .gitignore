@@ -1,0 +1,38 @@
+# Especificaciones privadas / prompt
+prompt_sistema_inventario.md
+
+# Archivos sensibles y credenciales
+.env
+.env.*
+*.env
+config/database.php
+*.pem
+*.key
+*.crt
+*.p12
+*.credentials
+
+# Dependencias y archivos generados
+vendor/
+node_modules/
+
+# Almacenamiento local, logs, respaldos y cargas de usuarios
+storage/logs/*
+!storage/logs/.gitkeep
+storage/backups/*
+!storage/backups/.gitkeep
+public/uploads/*
+!public/uploads/productos/
+public/uploads/productos/*
+!public/uploads/productos/.gitkeep
+*.log
+*.bak
+*.sql.gz
+
+# Sistema operativo e IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+.vscode/
+.idea/
