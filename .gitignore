@@ -1,5 +1,7 @@
-# Especificaciones privadas / prompt
+# Especificaciones privadas / prompt y notas internas
 prompt_sistema_inventario.md
+AUDITORIA_LOGICA_NEGOCIO.md
+PROGRESO_CIERRE_CAJA.md
 
 # Archivos sensibles y credenciales
 .env
